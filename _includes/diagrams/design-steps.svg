@@ -1,0 +1,9 @@
+<svg class="dia" viewBox="0 0 800 500" role="img" aria-label="Steps of a hardware project: design, simulation, prototype and test, with changes going back into the design">
+<path class="h" d="M80 90H320V200H80Z"/><path class="h" d="M480 90H720V200H480Z"/><path class="h" d="M480 300H720V410H480Z"/><path class="h" d="M80 300H320V410H80Z"/>
+<path class="s" d="M110 120H290V170H110ZM510 120H690V170H510ZM510 330H690V380H510ZM110 330H290V380H110Z"/>
+<path class="fl" d="M320 145H462M600 200V282M480 355H338"/>
+<path class="ah" d="M476 145l-14-8v16zM600 296l-8-14h16zM324 355l14-8v16z"/>
+<path class="r" d="M200 300V218"/><path class="ahr" d="M200 204l-8 14h16z"/>
+<text x="200" y="154" text-anchor="middle">Design</text><text x="600" y="154" text-anchor="middle">Simulation</text><text x="600" y="364" text-anchor="middle">Prototype</text><text x="200" y="364" text-anchor="middle">Test</text>
+<text x="222" y="259">Changes</text>
+</svg>
