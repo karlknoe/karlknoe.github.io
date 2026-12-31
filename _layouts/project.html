@@ -1,0 +1,22 @@
+---
+layout: default
+---
+<article class="project">
+  <header>
+    <h1>{{ page.title }}</h1>
+    <p class="lead">{{ page.summary }}</p>
+    <dl class="facts">
+      {% if page.dates %}<div><dt>When</dt><dd>{{ page.dates }}</dd></div>{% endif %}
+      {% if page.place %}<div><dt>Where</dt><dd>{{ page.place }}</dd></div>{% endif %}
+      {% if page.role %}<div><dt>My part</dt><dd>{{ page.role }}</dd></div>{% endif %}
+      {% if page.tools %}<div><dt>Tools and methods</dt><dd>{{ page.tools }}</dd></div>{% endif %}
+    </dl>
+  </header>
+  <div class="body">
+{{ content }}
+  </div>
+  {% assign all = site.projects | sort: "order" %}
+  {% for p in all %}{% if p.url == page.url %}{% assign i = forloop.index %}{% endif %}{% endfor %}
+  {% assign next = all[i] | default: all[0] %}
+  <p class="next">Next project: <a href="{{ next.url | relative_url }}">{{ next.title }}</a></p>
+</article>

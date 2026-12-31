@@ -1,0 +1,10 @@
+- name: Design
+  text: CATIA 3DEXPERIENCE, GD&T, tolerance stack-ups, hand-drawn section drawings
+- name: Simulation
+  text: Ansys, Abaqus, OpenFOAM (existing solvers)
+- name: Test and prototyping
+  text: Test fixtures, oil-flow testing, CMM and gauge measurement, 3D printing, resin molding
+- name: Programming
+  text: Python, MATLAB, basic C++ with Arduino
+- name: Languages
+  text: German (native), English (fluent, C2), French (B1), Spanish (A2)

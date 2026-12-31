@@ -1,0 +1,51 @@
+---
+layout: default
+---
+<section class="hero">
+  <div class="intro">
+    <h1>Mechanical engineering student with a keen interest in renewable energy.</h1>
+    <p>My name is Nils Knoeringer and I am currently pursuing my B.Sc. in mechanical engineering at the Karlsruhe Institute of Technology (KIT), specializing in Computational Engineering. My goal has always been to contribute my part to the global energy transition.</p>
+    <p>In 2025/2026 I took part in the exchange program GEARE, which consisted of an internship at Lucid Motors in Newark, CA, and a semester of classes at Purdue University.</p>
+    <p class="avail">{{ site.availability }}.</p>
+  </div>
+  <figure>
+    <a href="{{ '/projects/hybrid-tractor-powertrain/' | relative_url }}"><img src="{{ '/assets/img/gearbox-section.png' | relative_url }}" width="2200" height="1867" alt="Hand-drawn section of a seven-speed gearbox with shafts, gears, bearings and housing"></a>
+    <figcaption>Section of a seven-speed tractor gearbox, drawn by hand for the machine design workshop at KIT.</figcaption>
+  </figure>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <ul class="list">
+  {% assign all = site.projects | sort: "order" %}
+  {% for p in all %}
+    <li>
+      <div class="when">{{ p.dates }}</div>
+      <div class="what">
+        <h3><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3>
+        <p>{{ p.summary }}</p>
+      </div>
+      {% if p.image %}<img class="thumb" src="{{ p.image | relative_url }}" alt="" loading="lazy">{% endif %}
+    </li>
+  {% endfor %}
+  </ul>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <ul class="list">
+  {% for e in site.data.experience %}
+    <li>
+      <div class="when">{{ e.dates }}</div>
+      <div class="what"><h3>{{ e.title }}</h3><p class="org">{{ e.org }}</p><p>{{ e.text }}</p></div>
+    </li>
+  {% endfor %}
+  </ul>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <dl class="skills">
+  {% for s in site.data.skills %}<div><dt>{{ s.name }}</dt><dd>{{ s.text }}</dd></div>{% endfor %}
+  </dl>
+</section>

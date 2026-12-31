@@ -1,0 +1,17 @@
+title: Nils Knoeringer
+description: Engineering portfolio of Nils Knoeringer, mechanical engineering student at KIT.
+email: uvwgk@student.kit.edu
+linkedin: https://www.linkedin.com/in/nils-knoeringer
+location: Karlsruhe, Germany
+availability: Available full time from 3 May 2027 for 3 to 6 months
+
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
+defaults:
+  - scope: { path: "", type: projects }
+    values: { layout: project }
+
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]
