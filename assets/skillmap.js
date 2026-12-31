@@ -5,11 +5,12 @@
   var svg = map.querySelector('.links'), card = document.getElementById('skillcard');
   var home = document.createComment('card'), wide = window.matchMedia('(min-width: 1200px)');
   var calm = window.matchMedia('(prefers-reduced-motion: reduce)');
-  var active = null, near = null, frame = 0;
+  var active = null, near = null, frame = 0, last = 0, leave = 0;
+  var LAG = .2, FLOW = .3; // seconds: higher values make the movement slower and thicker
   card.parentNode.insertBefore(home, card);
 
   // every moving part has a resting place (x, y), an offset (dx, dy) and a size s
-  function part(el) { return { el: el, dx: 0, dy: 0, s: 1, vx: 0, vy: 0, vs: 0 }; }
+  function part(el) { return { el: el, dx: 0, dy: 0, s: 1, gx: 0, gy: 0, gs: 1 }; }
   var centre = part(card), parts = [centre], links = [];
   [].forEach.call(map.querySelectorAll('.area'), function (area) {
     var hub = part(area.querySelector('.hub'));
@@ -63,21 +64,32 @@
     });
   }
   function step() {
-    var moving = false;
+    // the goal follows the pointer slowly and each part follows its goal slowly:
+    // a soft start and a soft stop without any bounce, at the same speed on every screen
+    var now = performance.now(), dt = Math.min(.05, (now - last) / 1000), moving = false;
+    last = now;
+    var a = 1 - Math.exp(-dt / LAG), b = 1 - Math.exp(-dt / FLOW);
     parts.forEach(function (p) {
       var g = target(p);
       if (calm.matches) { p.dx = p.dy = 0; p.s = p === near ? 1.1 : 1; return; }
-      p.vx = (p.vx + (g.x - p.dx) * .11) * .74; p.dx += p.vx;
-      p.vy = (p.vy + (g.y - p.dy) * .11) * .74; p.dy += p.vy;
-      p.vs = (p.vs + (g.s - p.s) * .13) * .72; p.s += p.vs;
-      if (Math.abs(p.vx) + Math.abs(p.vy) > .02 || Math.abs(g.x - p.dx) + Math.abs(g.y - p.dy) > .05 || Math.abs(g.s - p.s) > .001) moving = true;
+      p.gx += (g.x - p.gx) * a; p.dx += (p.gx - p.dx) * b;
+      p.gy += (g.y - p.gy) * a; p.dy += (p.gy - p.dy) * b;
+      p.gs += (g.s - p.gs) * a; p.s += (p.gs - p.s) * b;
+      if (Math.abs(g.x - p.dx) + Math.abs(g.y - p.dy) > .05 || Math.abs(g.s - p.s) > .001) moving = true;
     });
     draw();
+    map.classList.toggle('moving', moving);
     frame = moving ? requestAnimationFrame(step) : 0;
   }
-  function wake() { if (wide.matches && !frame) frame = requestAnimationFrame(step); }
+  function wake() { if (wide.matches && !frame) { last = performance.now(); frame = requestAnimationFrame(step); } }
   function setNear(p) {
+    clearTimeout(leave);
     if (p === near) return;
+    // wait a moment in the gaps between two skills, so that the map does not twitch
+    if (!p) { leave = setTimeout(function () { change(null); }, 220); return; }
+    change(p);
+  }
+  function change(p) {
     if (near) near.el.style.zIndex = '';
     near = p;
     if (near) near.el.style.zIndex = 2;
