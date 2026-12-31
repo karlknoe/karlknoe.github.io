@@ -10,22 +10,23 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="top">
+{% include diagrams/defs.svg %}
+<header class="top"><div class="wrap">
   <a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
   <nav aria-label="Main">
     <a href="{{ '/#projects' | relative_url }}">Projects</a>
     <a href="{{ '/#experience' | relative_url }}">Experience</a>
     <a href="{{ '/#contact' | relative_url }}">Contact</a>
   </nav>
-</header>
+</div></header>
 <main id="main">
 {{ content }}
 </main>
-<footer id="contact">
+<footer id="contact"><div class="wrap">
   <h2>Contact</h2>
   <p class="mail"><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
   <p><a href="{{ site.linkedin }}">LinkedIn</a></p>
   <p>{{ site.location }}. {{ site.availability }}.</p>
-</footer>
+</div></footer>
 </body>
 </html>

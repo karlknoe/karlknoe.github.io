@@ -1,0 +1,8 @@
+<svg class="dia" viewBox="0 0 800 250" role="img" aria-label="Nine grinders are used for training and validation in four folds, four more grinders are kept separate for the final test">
+<g class="box"><path d="M30 70h44v70h-44zM86 70h44v70h-44zM142 70h44v70h-44zM198 70h44v70h-44zM254 70h44v70h-44zM310 70h44v70h-44zM366 70h44v70h-44zM422 70h44v70h-44zM478 70h44v70h-44z"/></g>
+<g class="boxr"><path d="M580 70h44v70h-44zM636 70h44v70h-44zM692 70h44v70h-44zM748 70h44v70h-44z"/></g>
+<path class="axis" d="M551 40V215"/>
+<text x="30" y="46" class="b">9 grinders</text><text x="580" y="46" class="b">4 grinders</text>
+<text x="30" y="180">Training and validation</text><text x="30" y="210">in four folds</text>
+<text x="580" y="180">Final test only</text>
+</svg>

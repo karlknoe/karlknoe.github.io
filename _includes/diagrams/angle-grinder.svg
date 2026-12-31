@@ -1,0 +1,14 @@
+<svg class="dia" viewBox="0 0 800 500" role="img" aria-label="Schematic of a bevel gear pair with two accelerometers on the housing and a vibration signal">
+<path class="f" d="M150 92H560q40 0 40 40V330H200V210H150Z"/>
+<path class="axis" d="M90 150H480M400 112V350"/>
+<path class="g" d="M130 132H195V168H130Z"/>
+<path class="h" d="M195 95 270 115V185L195 205Z"/>
+<path class="h" d="M205 215 278 196H522L595 215 560 250H240Z"/>
+<path class="g" d="M378 250H422V345H378Z"/>
+<path class="s" d="M250 52H310V92H250Z"/><path class="s" d="M600 230H660V270H600Z"/>
+<path class="r" d="M310 72H350"/><path class="r" d="M630 230V94"/>
+<text x="360" y="79">Accelerometer 1</text><text x="612" y="79">Accelerometer 2</text>
+<text x="112" y="196" text-anchor="end">Drive</text><text x="440" y="368">Output</text>
+<path class="axis" d="M60 435H700"/>
+<path class="sig" d="M60 435l12-8 10 16 11-20 10 24 11-18 10 10 12-9 10 13 11-34 9 62 10-70 10 58 11-30 10 12 12-9 11 13 10-16 11 18 10-11 12-6 10 12 11-36 9 66 10-74 10 60 11-31 10 13 12-9 11 12 10-17 11 19 10-12 12-5 10 12 11-35 9 64 10-72 10 59 11-31 10 13 12-9 11 12 10-17 11 19 10-12 12-5 10 12 11-35 9 64 10-72 10 59 11-31 10 13 12-9 11 12 10-17 11 19 10-12 12-5"/>
+</svg>

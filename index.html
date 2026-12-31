@@ -1,37 +1,38 @@
 ---
 layout: default
 ---
-<section class="hero">
+<section class="hero"><div class="wrap">
   <div class="intro">
     <h1>Mechanical engineering student with a keen interest in renewable energy.</h1>
     <p>My name is Nils Knoeringer and I am currently pursuing my B.Sc. in mechanical engineering at the Karlsruhe Institute of Technology (KIT), specializing in Computational Engineering. My goal has always been to contribute my part to the global energy transition.</p>
     <p>In 2025/2026 I took part in the exchange program GEARE, which consisted of an internship at Lucid Motors in Newark, CA, and a semester of classes at Purdue University.</p>
     <p class="avail">{{ site.availability }}.</p>
+    <p class="cta"><a class="btn" href="#projects">View projects</a> <a href="{{ site.linkedin }}">LinkedIn</a></p>
   </div>
   <figure>
-    <a href="{{ '/projects/hybrid-tractor-powertrain/' | relative_url }}"><img src="{{ '/assets/img/gearbox-section.png' | relative_url }}" width="2200" height="1867" alt="Hand-drawn section of a seven-speed gearbox with shafts, gears, bearings and housing"></a>
+    <a href="{{ '/projects/hybrid-tractor-powertrain/' | relative_url }}"><img src="{{ '/assets/img/gearbox-section-light.webp' | relative_url }}" width="2000" height="1683" alt="Hand-drawn section of a seven-speed gearbox with shafts, gears, bearings and housing"></a>
     <figcaption>Section of a seven-speed tractor gearbox, drawn by hand for the machine design workshop at KIT.</figcaption>
   </figure>
-</section>
+</div></section>
 
-<section id="projects">
+<section id="projects"><div class="wrap">
   <h2>Projects</h2>
-  <ul class="list">
+  <ul class="cards">
   {% assign all = site.projects | sort: "order" %}
   {% for p in all %}
-    <li>
-      <div class="when">{{ p.dates }}</div>
+    <li><a href="{{ p.url | relative_url }}">
+      <div class="sheet">{% if p.diagram %}{% include diagrams/{{ p.diagram }}.svg %}{% elsif p.image %}<img src="{{ p.image | relative_url }}" alt="">{% endif %}</div>
       <div class="what">
-        <h3><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3>
+        <h3>{{ p.title }}</h3>
         <p>{{ p.summary }}</p>
+        <p class="when">{{ p.dates }}</p>
       </div>
-      {% if p.image %}<img class="thumb" src="{{ p.image | relative_url }}" alt="" loading="lazy">{% endif %}
-    </li>
+    </a></li>
   {% endfor %}
   </ul>
-</section>
+</div></section>
 
-<section id="experience">
+<section id="experience"><div class="wrap">
   <h2>Experience</h2>
   <ul class="list">
   {% for e in site.data.experience %}
@@ -41,11 +42,11 @@ layout: default
     </li>
   {% endfor %}
   </ul>
-</section>
+</div></section>
 
-<section id="skills">
+<section id="skills"><div class="wrap">
   <h2>Skills</h2>
   <dl class="skills">
   {% for s in site.data.skills %}<div><dt>{{ s.name }}</dt><dd>{{ s.text }}</dd></div>{% endfor %}
   </dl>
-</section>
+</div></section>

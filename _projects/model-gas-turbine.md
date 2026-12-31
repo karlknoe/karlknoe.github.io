@@ -6,11 +6,14 @@ place: Lab course, KIT
 role: Group experiment, own report section on blade cooling
 tools: Thermodynamic cycle analysis
 order: 4
+diagram: gas-turbine
 ---
 
 ## The experiment
 
 As part of a lab course at KIT, our group operated a small model gas turbine at different loads and evaluated its thermodynamic cycle. This turbine works without blade cooling.
+
+{% include diagram.html name="gas-turbine" caption="General layout of a simple gas turbine. This is a schematic and not a drawing of the test rig." %}
 
 ## Blade cooling
 

@@ -6,11 +6,14 @@ place: IPEK, KIT
 role: Sole author
 tools: Systematic literature review, DRM framework
 order: 5
+diagram: fuel-cell
 ---
 
 ## Motivation
 
 My goal in studying mechanical engineering has always been to contribute my part to the global energy transition. That is why I am currently writing my bachelor's thesis at the Institute of Product Engineering (IPEK) on a stakeholder analysis for the market introduction of high-temperature fuel cells at the megawatt scale in Germany.
+
+{% include diagram.html name="fuel-cell" caption="General principle of a fuel cell, simplified." %}
 
 ## Method
 

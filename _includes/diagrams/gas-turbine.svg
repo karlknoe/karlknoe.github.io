@@ -1,0 +1,16 @@
+<svg class="dia" viewBox="0 0 800 500" role="img" aria-label="Schematic of a simple gas turbine with compressor, combustion chamber, turbine and load on one shaft">
+<path class="axis" d="M50 300H770"/>
+<path class="g" d="M290 288H500V312H290ZM640 288H690V312H640Z"/>
+<path class="h" d="M150 190 290 245V355L150 410Z"/>
+<path class="h" d="M500 245 640 190V410L500 355Z"/>
+<path class="s" d="M315 80H475V160H315Z"/>
+<path class="g" d="M690 255H760V345H690Z"/>
+<path class="fl" d="M60 235H140"/><path class="ah" d="M140 235l-14-8v16z"/>
+<path class="fl" d="M270 237V120H305"/><path class="ah" d="M315 120l-14-8v16z"/>
+<path class="r" d="M475 120H520V227"/><path class="ahr" d="M520 237l-8-14h16z"/>
+<path class="r" d="M620 198V120H700"/><path class="ahr" d="M712 120l-14-8v16z"/>
+<path class="fl" d="M395 30V70"/><path class="ah" d="M395 80l-8-14h16z"/>
+<text x="410" y="50">Fuel</text><text x="60" y="222">Air</text><text x="655" y="104">Exhaust</text>
+<text x="395" y="190" text-anchor="middle">Combustion chamber</text>
+<text x="220" y="446" text-anchor="middle">Compressor</text><text x="570" y="446" text-anchor="middle">Turbine</text><text x="725" y="378" text-anchor="middle">Load</text>
+</svg>

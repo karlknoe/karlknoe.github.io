@@ -11,7 +11,7 @@ Website of Nils Knoeringer, built with GitHub Pages and Jekyll. Everything is pl
 
 ## Add a project
 
-Copy a file in `_projects/`, give it a new name (it becomes the address), and change the block between the `---` lines. `order` sets the position in the list. `image` is optional and shows a small picture on the home page.
+Copy a file in `_projects/`, give it a new name (it becomes the address), and change the block between the `---` lines. `order` sets the position in the list. For the picture on the home page, set `image` to a file in `assets/img/`, or `diagram` to the name of a drawing in `_includes/diagrams/`.
 
 ## Add a picture
 

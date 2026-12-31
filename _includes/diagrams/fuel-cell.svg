@@ -1,0 +1,12 @@
+<svg class="dia" viewBox="0 0 800 500" role="img" aria-label="Schematic of a fuel cell with anode, electrolyte and cathode, supplied with fuel and air and delivering electricity and heat">
+<path class="h" d="M270 160H350V400H270Z"/><path class="s" d="M350 160H450V400H350Z"/><path class="h" d="M450 160H530V400H450Z"/>
+<path class="g" d="M310 160V80H365M435 80H490V160" fill="none"/><circle class="s" cx="400" cy="80" r="35"/>
+<path class="r" d="M405 58 390 82H410L395 104"/>
+<path class="fl" d="M90 220H250"/><path class="ah" d="M262 220l-14-8v16z"/>
+<path class="fl" d="M710 220H550"/><path class="ah" d="M538 220l14-8v16z"/>
+<path class="r" d="M262 350H105"/><path class="ahr" d="M90 350l14-8v16z"/>
+<path class="r" d="M538 350H695"/><path class="ahr" d="M710 350l-14-8v16z"/>
+<text x="90" y="205">Fuel</text><text x="710" y="205" text-anchor="end">Air</text><text x="450" y="50">Electricity</text>
+<text x="90" y="384">Heat</text><text x="710" y="384" text-anchor="end">Heat</text>
+<text x="300" y="440" text-anchor="end">Anode</text><text x="400" y="440" text-anchor="middle">Electrolyte</text><text x="500" y="440">Cathode</text>
+</svg>

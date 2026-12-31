@@ -6,11 +6,14 @@ place: wbk Institute of Production Science, KIT
 role: Run inventory, data loader, tests, random forest model
 tools: Python, NumPy, SciPy, pandas, scikit-learn, Matplotlib, pytest, Git, Claude (coding assistant)
 order: 2
+diagram: angle-grinder
 ---
 
 ## The project
 
 In this team project at the wbk Institute of Production Science, we want to find out whether damaged gears in an angle grinder can be recognized from vibration data. For this we use measurements from two triaxial accelerometers, which were recorded at six different speeds.
+
+{% include diagram.html name="angle-grinder" caption="Schematic of the bevel gears and the two sensors, not to scale. The signal is only an illustration and does not show measured data." %}
 
 ## My part in the team
 
@@ -21,6 +24,8 @@ My teammates developed the base structure of the project, the data check and the
 ## Validation
 
 Measurements from the same machine are very similar to each other. That is why we decided as a team to always keep all recordings of one grinder together, so that the model cannot simply recognize a machine it already knows. We used nine grinders for training and validation in four folds, and kept four more separate for the final test.
+
+{% include diagram.html name="validation-split" caption="Separation of the grinders for training, validation and the final test." %}
 
 I also removed the overall loudness from the data, as it can differ between machines for reasons that are not related to the damage.
 
