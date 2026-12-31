@@ -13,7 +13,7 @@
       text: I use Git for the shared code of our team project at the wbk, and this website is hosted on GitHub.
       project: gear-damage-detection
     - name: MATLAB
-      text: I know MATLAB in addition to Python.
+      text: I used MATLAB in several courses during my exchange at Purdue University, such as Measurement and Control Systems and Fluid Mechanics.
     - name: C++ (basic)
       text: I used C++ together with Arduino at the youth science competition Jugend forscht.
     - name: Excel
@@ -30,7 +30,7 @@
       text: At Lucid Motors I compared different geometries regarding stress, displacement and safety margins, and afterwards compared the simulation with measurements.
       project: drive-unit-test-hardware
     - name: Abaqus
-      text: I worked with Abaqus before my internship at Lucid Motors.
+      text: I learned finite element analysis with Abaqus in the course Introduction to the Finite Element Method at KIT.
     - name: Hand calculations
       text: I calculated gear ratios, bearings and shafts for a tractor gearbox by hand, and later the pressure drop and flow rate for oil flow tests.
       project: hybrid-tractor-powertrain
@@ -76,10 +76,10 @@
     - name: Stakeholder analysis
       text: I am analyzing which stakeholders matter for the market introduction of high-temperature fuel cells in Germany.
       project: fuel-cell-stakeholders
-    - name: Design Research Methodology
+    - name: DRM framework
       text: The Design Research Methodology (DRM) is the framework of my bachelor's thesis.
       project: fuel-cell-stakeholders
-    - name: Expert interviews (planned)
+    - name: Interviews (planned)
       text: I am planning to conduct interviews with experts for my bachelor's thesis in January 2027.
       project: fuel-cell-stakeholders
     - name: Lab experiments
