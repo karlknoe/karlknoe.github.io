@@ -118,33 +118,28 @@ footer h2{margin-bottom:1rem}footer p{margin-bottom:.5rem}
 .map{position:relative;margin-top:1.75rem;display:grid;gap:2rem}
 .map .links{display:none}.map>.card{order:-1}
 .map ul{list-style:none;margin:.75rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}
-.node{font:inherit;color:inherit;text-align:left;cursor:pointer;background:var(--sheet);border:2px solid transparent;border-radius:2rem;padding:.35rem 1rem;line-height:1.35}
+.node{font:inherit;color:inherit;text-align:left;cursor:pointer;background:var(--sheet);border:2px solid transparent;border-radius:.6rem;padding:.35rem .8rem;line-height:1.35}
 .node:hover{border-color:var(--ink)}
 .node:focus-visible{outline:3px solid var(--red);outline-offset:2px}
-.hub{background:var(--deep);color:#eef4f7;font-weight:600}
+.hub{background:var(--deep);color:#eef4f7;font-weight:600;border-radius:.8rem}
 .node[aria-pressed=true]{background:#fff;color:var(--ink);border-color:var(--red)}
-.card{border:2px solid var(--ink);background:#fff;padding:1.25rem 1.5rem;border-radius:1.75rem}
+.card{border:2px solid var(--ink);background:#fff;padding:1.25rem 1.4rem;border-radius:1rem}
 .card h3{font-size:1.75rem;margin-bottom:.5rem}
-.card p{margin:0;text-wrap:balance}.card .where{color:var(--soft);font-size:1rem}
+.card p{margin:0}.card .where{color:var(--soft);font-size:1rem}
 .card .where:empty{display:none}
-.card .go{margin-top:.75rem;font-weight:600}
+.card .go{margin-top:.9rem;font-weight:600}
 .area .card{margin-top:1rem;border-color:var(--red)}
 .side{display:grid;gap:2rem}
-#skills{overflow-x:clip}
-@media(min-width:1200px){
- .map{width:min(100vw - 4rem,82rem);left:50%;transform:translateX(-50%);grid-template-columns:minmax(0,1fr) 23rem minmax(0,1fr);gap:0 1.75rem;align-items:center;padding-block:1rem}
- .map .links{display:block;position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
- .links path{fill:none;stroke:#b4c2cb;stroke-width:2;stroke-linecap:round}.links .on{stroke:var(--red);stroke-width:3}
- .map button,.map .card{position:relative}.moving .node,.moving .card{will-change:transform}
- .map>.card{order:0;width:23rem;height:23rem;border-radius:50%;padding:1.5rem 3.1rem;display:flex;flex-direction:column;justify-content:center;text-align:center;font-size:1rem;line-height:1.45}
- .map>.card.picked{border-color:var(--red)}
- .card .where{font-size:.95rem}
- .area{display:grid;grid-template-columns:8rem minmax(0,1fr);gap:1.75rem;align-items:center}
- .s0 .area{grid-template-columns:minmax(0,1fr) 8rem}
+@media(min-width:1100px){
+ .map{grid-template-columns:minmax(0,1fr) 17.5rem minmax(0,1fr);gap:0 2.75rem;align-items:center}
+ .map .links{display:block;position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+ .links path{fill:none;stroke:#b4c2cb;stroke-width:2}.links .on{stroke:var(--red);stroke-width:3}
+ .map button,.map .card{position:relative}.map>.card{order:0}
+ .area{display:grid;grid-template-columns:9.5rem minmax(0,1fr);gap:2rem;align-items:center}
+ .s0 .area{grid-template-columns:minmax(0,1fr) 9.5rem}
  .s0 .hub{order:2}
- .map .hub{width:8rem;height:8rem;border-radius:50%;padding:0 .3rem;text-align:center;font-size:1rem;line-height:1.25}
- .map ul{margin:0;flex-direction:column;align-items:flex-start;gap:.45rem}
+ .map ul{margin:0;flex-direction:column;align-items:flex-start;gap:.35rem}
  .s0 ul{align-items:flex-end}
- .map li .node{padding:.2rem .9rem;font-size:1.05rem;white-space:nowrap}
- .side{gap:2rem}
+ .map li .node{padding:.2rem .7rem;font-size:1.05rem}
+ .side{gap:1.75rem}
 }
