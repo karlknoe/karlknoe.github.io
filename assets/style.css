@@ -101,3 +101,16 @@ footer h2{margin-bottom:1rem}footer p{margin-bottom:.5rem}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media print{nav,.skip,.next,.cta{display:none}}
+
+/* charts */
+.dia .sm{font-size:20px;fill:var(--soft)}
+.dia .grid{stroke:#c9d4db;stroke-width:1.5}.dia .base{stroke:var(--soft);stroke-width:1.5}
+.dia .ln path{stroke-width:3.5}.dia .d path{stroke:#1d6fa5}.dia .w path{stroke:var(--red)}
+.dia .ln circle{stroke:var(--sheet);stroke-width:2}.dia .d circle{fill:#1d6fa5}.dia .w circle{fill:var(--red)}
+.dia .ln .hit{stroke:transparent;stroke-width:20}.dia rect.hit{fill:transparent}
+.dia .ln:hover path:not(.hit){stroke-width:6}
+.dia .cap{fill:#1d6fa5;stroke:none}.dia .req{stroke:var(--red);stroke-width:5}
+.dia .bar:hover .cap{fill:#155a88}
+.dia .win{stroke:#1d6fa5}.dia .br{stroke:#9fb0bb;stroke-width:2.5}
+.dia .lf1{fill:var(--red);stroke:var(--red)}
+.scroll{overflow-x:auto}
