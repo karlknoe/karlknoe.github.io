@@ -32,6 +32,11 @@ layout: default
   </ul>
 </div></section>
 
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  {% include skillmap.html %}
+</div></section>
+
 <section id="experience"><div class="wrap">
   <h2>Experience</h2>
   <ul class="list">
@@ -42,11 +47,4 @@ layout: default
     </li>
   {% endfor %}
   </ul>
-</div></section>
-
-<section id="skills"><div class="wrap">
-  <h2>Skills</h2>
-  <dl class="skills">
-  {% for s in site.data.skills %}<div><dt>{{ s.name }}</dt><dd>{{ s.text }}</dd></div>{% endfor %}
-  </dl>
 </div></section>

@@ -1,0 +1,22 @@
+<div class="map" id="skillmap">
+  <svg class="links" aria-hidden="true"></svg>
+  {% for side in (0..1) %}{% assign off = side | times: 3 %}
+  <div class="side s{{ side }}">
+    {% for a in site.data.skills limit: 3 offset: off %}
+    <div class="area">
+      <button type="button" class="node hub" aria-pressed="false" data-text="{{ a.text | escape }}">{{ a.name | escape }}</button>
+      <ul>
+      {% for s in a.skills %}<li><button type="button" class="node" aria-pressed="false" data-text="{{ s.text | escape }}"{% if s.project %}{% for p in site.projects %}{% if p.slug == s.project %} data-url="{{ p.url | relative_url }}" data-project="{{ p.title | escape }}"{% endif %}{% endfor %}{% endif %}>{{ s.name | escape }}</button></li>
+      {% endfor %}</ul>
+    </div>
+    {% endfor %}
+  </div>
+  {% if side == 0 %}<div class="card" id="skillcard" aria-live="polite">
+    <p class="where"></p>
+    <h3>My skills</h3>
+    <p class="text">Select a skill to see where I have used it.</p>
+    <p class="go" hidden><a href="#"></a></p>
+  </div>{% endif %}
+  {% endfor %}
+</div>
+<script src="{{ '/assets/skillmap.js' | relative_url }}" defer></script>

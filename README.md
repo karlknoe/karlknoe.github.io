@@ -5,7 +5,8 @@ Website of Nils Knoeringer, built with GitHub Pages and Jekyll. Everything is pl
 | To change | Edit |
 | --- | --- |
 | A project page | the matching file in `_projects/` |
-| Experience or skills | `_data/experience.yml`, `_data/skills.yml` |
+| Experience | `_data/experience.yml` |
+| Skill map | `_data/skills.yml` |
 | Email, LinkedIn, availability | `_config.yml` |
 | Headline and introduction | `index.html` |
 

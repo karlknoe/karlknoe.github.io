@@ -1,10 +1,101 @@
-- name: Design
-  text: CATIA 3DEXPERIENCE, GD&T, tolerance stack-ups, hand-drawn section drawings
-- name: Simulation
-  text: Ansys, Abaqus, OpenFOAM (existing solvers)
-- name: Test and prototyping
-  text: Test fixtures, oil-flow testing, CMM and gauge measurement, 3D printing, resin molding
-- name: Programming
-  text: Python, MATLAB, basic C++ with Arduino
-- name: Languages
-  text: German (native), English (fluent, C2), French (B1), Spanish (A2)
+# Skill map on the home page. The first three areas stand on the left, the others on the right.
+# Each skill needs a name and a text. "project" is optional: the file name of a page in _projects/ without .md
+- name: Programming and data
+  text: I mostly work with Python, currently for a machine learning project with vibration data.
+  skills:
+    - name: Python
+      text: I use Python in a team project at the wbk to evaluate vibration data, including automated tests and plots. I also completed a KIT course in data science with Python with the grade 1.0.
+      project: gear-damage-detection
+    - name: Machine learning
+      text: I trained and tested a random forest with scikit-learn, which classifies damaged gears from vibration data.
+      project: gear-damage-detection
+    - name: Git and GitHub
+      text: I use Git for the shared code of our team project at the wbk, and this website is hosted on GitHub.
+      project: gear-damage-detection
+    - name: MATLAB
+      text: I know MATLAB in addition to Python.
+    - name: C++ (basic)
+      text: I used C++ together with Arduino at the youth science competition Jugend forscht.
+    - name: Excel
+      text: At Hydro-Ingenieure in Kaiserslautern, I built an Excel tool that evaluates the operating data of a treatment plant and calculates the contents of its tanks.
+- name: Computational engineering
+  text: This is my specialization at KIT. I work with flow simulations as well as with the finite element method.
+  skills:
+    - name: OpenFOAM
+      text: As a working student at Schaeffler, I run flow simulations for electrolysis with the team's existing solvers, and I am building a knowledge base for them.
+    - name: Finite element method
+      text: I completed the KIT course Introduction to the Finite Element Method with the grade 1.0 and used the method in practice at Lucid Motors.
+      project: drive-unit-test-hardware
+    - name: Ansys
+      text: At Lucid Motors I compared different geometries regarding stress, displacement and safety margins, and afterwards compared the simulation with measurements.
+      project: drive-unit-test-hardware
+    - name: Abaqus
+      text: I worked with Abaqus before my internship at Lucid Motors.
+    - name: Hand calculations
+      text: I calculated gear ratios, bearings and shafts for a tractor gearbox by hand, and later the pressure drop and flow rate for oil flow tests.
+      project: hybrid-tractor-powertrain
+- name: Mechanical design
+  text: I learned mechanical design in the workshops at KIT and applied it during my internship at Lucid Motors.
+  skills:
+    - name: CATIA 3DEXPERIENCE
+      text: I learned CATIA at Lucid Motors and designed the parts of three hardware projects with it.
+      project: drive-unit-test-hardware
+    - name: GD&T
+      text: I created drawings with functional datums and tolerance stack-ups, and revised them after test results and feedback from the supplier.
+      project: drive-unit-test-hardware
+    - name: Gears and bearings
+      text: I derived the ratios of a seven-speed gearbox and selected the bearings for its five shafts according to ISO 281.
+      project: hybrid-tractor-powertrain
+    - name: Section drawings
+      text: I drew the sections of a complete tractor powertrain by hand.
+      project: hybrid-tractor-powertrain
+- name: Testing and prototyping
+  text: At Lucid Motors I took three hardware projects from the first concept to assembly and testing.
+  skills:
+    - name: Test fixtures
+      text: I was responsible for three projects on test hardware for electric drive units, including ordering, assembly and the user manuals.
+      project: drive-unit-test-hardware
+    - name: Measurement
+      text: I compared simulations with CMM and gauge measurements and created a standard template for measurements.
+      project: drive-unit-test-hardware
+    - name: Oil flow testing
+      text: I designed one fixture for oil flow tests and another one to make the flow visible, and analyzed the recorded videos.
+      project: drive-unit-test-hardware
+    - name: 3D printing
+      text: I used 3D-printed prototypes to check the test setup before the final parts were manufactured.
+      project: drive-unit-test-hardware
+    - name: Resin molding
+      text: I made resin plugs to seal flow passages and improved the molds after the first ones failed.
+      project: drive-unit-test-hardware
+- name: Research
+  text: In my bachelor's thesis at the IPEK I am working on the market introduction of high-temperature fuel cells at the megawatt scale.
+  skills:
+    - name: Literature review
+      text: For my bachelor's thesis I am conducting a systematic literature review. So far I have screened about 30 papers and more than 30 sources of grey literature.
+      project: fuel-cell-stakeholders
+    - name: Stakeholder analysis
+      text: I am analyzing which stakeholders matter for the market introduction of high-temperature fuel cells in Germany.
+      project: fuel-cell-stakeholders
+    - name: Design Research Methodology
+      text: The Design Research Methodology (DRM) is the framework of my bachelor's thesis.
+      project: fuel-cell-stakeholders
+    - name: Expert interviews (planned)
+      text: I am planning to conduct interviews with experts for my bachelor's thesis in January 2027.
+      project: fuel-cell-stakeholders
+    - name: Lab experiments
+      text: In a lab course our group operated a small model gas turbine at different loads and evaluated its thermodynamic cycle.
+      project: model-gas-turbine
+- name: Teamwork and communication
+  text: I have worked in several student teams, and I have been teaching and leading groups at university as well as in my free time.
+  skills:
+    - name: Project planning
+      text: I was responsible for the project planning of our tractor powertrain across three design reviews.
+      project: hybrid-tractor-powertrain
+    - name: Teaching
+      text: As a tutor for Engineering Mechanics I at KIT, I taught groups of about 20 students, corrected exercises and held oral colloquia.
+    - name: Working with partners
+      text: In the student project Basola I mostly handle contact with companies, research institutes and other partners.
+    - name: Leading groups
+      text: I coached handball training sessions with up to 45 people, and I am a group leader with the German youth scouts, with camps for up to 60 scouts.
+    - name: Languages
+      text: German (native), English (fluent, C2), French (B1) and Spanish (A2).
